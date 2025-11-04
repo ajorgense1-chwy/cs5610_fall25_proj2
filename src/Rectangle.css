@@ -1,0 +1,18 @@
+.border {
+
+    border: solid 2px black;
+}
+
+.redBorder {
+    border: solid 2px red;
+}
+
+.blueBorder {
+        border: solid 2px red;
+
+}
+
+.greenBorder {
+        border: solid 2px green;
+
+}

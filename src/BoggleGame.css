@@ -1,0 +1,20 @@
+.boggleRow {
+    display: flex;
+    width: 100px;
+
+}
+
+.boggleCell {
+    border: 1px solid darkgray;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boggleCell:hover {
+    background-color: grey;
+    border-color: black;
+    cursor: pointer;
+}
